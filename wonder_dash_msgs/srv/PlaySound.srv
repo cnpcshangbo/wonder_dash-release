@@ -1,5 +1,0 @@
-# Name of a built-in sound, for example hi, bye, okay, cat. Empty stops playback.
-string sound
----
-bool success
-string message
