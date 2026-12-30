@@ -1,0 +1,13 @@
+Source: ros-rolling-wonder-dash-driver
+Section: misc
+Priority: optional
+Maintainer: "Bo Shang" <cnpcshangbo@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), python3-pytest <!nocheck>, ros-rolling-ament-flake8 <!nocheck>, ros-rolling-ament-pep257 <!nocheck>, ros-rolling-diagnostic-msgs, ros-rolling-geometry-msgs, ros-rolling-nav-msgs, ros-rolling-rcl-interfaces, ros-rolling-rclpy, ros-rolling-sensor-msgs, ros-rolling-std-srvs, ros-rolling-tf2-ros-py, ros-rolling-wonder-dash-msgs, ros-rolling-ros-workspace, python3-all, python3-setuptools, dh-python
+Homepage: https://index.ros.org/p/wonder_dash_driver/#rolling
+Standards-Version: 3.9.2
+
+Package: ros-rolling-wonder-dash-driver
+Architecture: any
+Depends: ${python3:Depends}, ${misc:Depends}, python3-bleak, ros-rolling-diagnostic-msgs, ros-rolling-geometry-msgs, ros-rolling-nav-msgs, ros-rolling-rcl-interfaces, ros-rolling-rclpy, ros-rolling-sensor-msgs, ros-rolling-std-srvs, ros-rolling-tf2-ros-py, ros-rolling-wonder-dash-msgs, ros-rolling-ros-workspace
+Description: ROS 2 driver for the Wonder Workshop Dash robot over Bluetooth LE, with a simulated robot.
+ Unofficial, not affiliated with Wonder Workshop.
