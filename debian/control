@@ -1,0 +1,13 @@
+Source: ros-rolling-wonder-dash-bringup
+Section: misc
+Priority: optional
+Maintainer: "Bo Shang" <cnpcshangbo@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), ros-rolling-ament-cmake, ros-rolling-ament-cmake-ros <!nocheck>, ros-rolling-diagnostic-msgs <!nocheck>, ros-rolling-geometry-msgs <!nocheck>, ros-rolling-launch-testing <!nocheck>, ros-rolling-launch-testing-ament-cmake <!nocheck>, ros-rolling-launch-testing-ros <!nocheck>, ros-rolling-nav-msgs <!nocheck>, ros-rolling-rclpy <!nocheck>, ros-rolling-sensor-msgs <!nocheck>, ros-rolling-std-srvs <!nocheck>, ros-rolling-tf2-ros-py <!nocheck>, ros-rolling-wonder-dash-msgs <!nocheck>, ros-rolling-ros-workspace
+Homepage: https://index.ros.org/p/wonder_dash_bringup/#rolling
+Standards-Version: 3.9.2
+
+Package: ros-rolling-wonder-dash-bringup
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-launch, ros-rolling-launch-ros, ros-rolling-robot-state-publisher, ros-rolling-wonder-dash-description, ros-rolling-wonder-dash-driver, ros-rolling-xacro, ros-rolling-ros-workspace
+Description: Launch files and configuration for the Wonder Workshop Dash robot.
+ Unofficial, not affiliated with Wonder Workshop.
