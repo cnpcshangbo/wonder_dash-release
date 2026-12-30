@@ -1,3 +1,4 @@
+release_repo_url: https://github.com/cnpcshangbo/wonder_dash-release.git
 tracks:
   rolling:
     actions:
