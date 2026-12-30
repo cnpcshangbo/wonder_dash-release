@@ -1,0 +1,50 @@
+{
+ "kind": "active-slam-explore",
+ "iteration": 2,
+ "hypothesis": "With the heading corrected, the robot drives towards its goals from any start heading.",
+ "change": "steer by unwrapped heading + start heading; the run 1 code left out the start heading",
+ "also_different": "the map is smaller than in run 1, to fit the floor",
+ "predicted": {
+  "gain": [
+   0.87,
+   0.98
+  ],
+  "ends": "time limit, guard not reached",
+  "without_the_change": "gain -1.0, guard after 8 to 21 s"
+ },
+ "supported": "gain >= 0.7 over at least 30 s, guard not reached",
+ "refuted": "gain <= 0",
+ "otherwise": "no verdict",
+ "cell_m": 0.05,
+ "ir_obstacle": 30,
+ "speed_mps": 0.12,
+ "turn_radps": 0.7,
+ "relocalize": false,
+ "max_seconds": 90.0,
+ "max_silence_s": 0.5,
+ "max_step_m": 0.1,
+ "max_twist_deg": 15,
+ "stuck_s_ticks": [
+  1.5,
+  50
+ ],
+ "settle_s": 3.0,
+ "start_heading_target_deg": 180,
+ "start_tolerance_deg": 15,
+ "phone": "iPhone 13 tail rubber-band, iMuninn ARKit, recorded only",
+ "floor_m": 2.0,
+ "bound_m": 0.65,
+ "guard_m": 0.75,
+ "source_sha256": {
+  "explorer.py": "f96dee358329bd64aeda2080d253fcc57aca5708fbfd7f693ad0b50461d4c0d8",
+  "wonder_dash_driver/__init__.py": "416a00b930e5f3cc6435c66a925ede8443b646541e735ce412d616b28e3dc1cb",
+  "wonder_dash_driver/ble.py": "59b396c8f42fdfddd083e578963d36f39bb2bd34ba75663c3704ae1a20978457",
+  "wonder_dash_driver/fake.py": "5f5744034946a68c8baaf3252a6207912264a8e2304e3a9df29f898c14a1c9cf",
+  "wonder_dash_driver/kinematics.py": "699828bc43abd6ea40235e5d6c522b7083da376301054ffc72785b8d07266863",
+  "wonder_dash_driver/link.py": "16710705857765f0ef37f40e38971d1ec90e8ccefef26cc7c0e52e537ee20356",
+  "wonder_dash_driver/protocol.py": "4dc4d2a637cc6020074abe3912b9b82b70b865bbcd0bf006839dd58243f1b37f"
+ },
+ "start_heading_deg": -174.63,
+ "run_id": "run-006",
+ "date": "2026-12-26"
+}

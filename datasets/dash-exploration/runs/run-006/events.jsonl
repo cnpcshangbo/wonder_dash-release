@@ -1,0 +1,7 @@
+{"t": 0.0, "type": "goal", "goal": [0.125, 0.125], "why": "no goal"}
+{"t": 7.6334, "type": "goal", "goal": [0.125, -0.07499999999999996], "why": "reached"}
+{"t": 14.8066, "type": "goal", "goal": [0.025000000000000022, -0.125], "why": "reached"}
+{"t": 17.8379, "type": "goal", "goal": [0.22499999999999998, -0.175], "why": "reached"}
+{"t": 25.2145, "type": "goal", "goal": [0.275, -0.275], "why": "reached"}
+{"t": 27.5384, "type": "goal", "goal": [0.3750000000000001, -0.07499999999999996], "why": "reached"}
+{"t": 32.4392, "type": "end", "reason": "knocked: it turned without its wheels"}

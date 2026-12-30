@@ -1,0 +1,7 @@
+{"t": 0.0, "type": "goal", "goal": [0.125, 0.125], "why": "no goal"}
+{"t": 7.5749, "type": "goal", "goal": [0.17500000000000004, -0.025000000000000022], "why": "reached"}
+{"t": 12.423, "type": "goal", "goal": [0.025000000000000022, -0.07499999999999996], "why": "reached"}
+{"t": 16.6158, "type": "goal", "goal": [0.22499999999999998, -0.125], "why": "reached"}
+{"t": 23.7354, "type": "goal", "goal": [0.025000000000000022, -0.175], "why": "reached"}
+{"t": 31.5156, "type": "goal", "goal": [0.22499999999999998, -0.275], "why": "reached"}
+{"t": 33.789, "type": "end", "reason": "the robot reported a bump or stall"}

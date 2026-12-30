@@ -1,0 +1,27 @@
+{
+ "hypothesis": "With the heading corrected, the robot drives towards its goals from any start heading.",
+ "change": "steer by unwrapped heading + start heading; the run 1 code left out the start heading",
+ "predicted": {
+  "gain": [
+   0.87,
+   0.98
+  ],
+  "ends": "time limit, guard not reached",
+  "without_the_change": "gain -1.0, guard after 8 to 21 s"
+ },
+ "supported": "gain >= 0.7 over at least 30 s, guard not reached",
+ "refuted": "gain <= 0",
+ "otherwise": "no verdict",
+ "cell_m": 0.05,
+ "bound_m": 0.55,
+ "guard_m": 0.65,
+ "floor_m": 1.8,
+ "speed_mps": 0.12,
+ "turn_radps": 0.7,
+ "max_seconds": 90.0,
+ "ir_obstacle": 60,
+ "start_heading_deg": 174.99,
+ "date": "2026-12-26",
+ "ended_by": "time limit",
+ "explored_s": 90.03
+}

@@ -1,0 +1,10 @@
+{"t": 0.0, "type": "goal", "goal": [-0.12499999999999978, -0.12499999999999978], "why": "no goal"}
+{"t": 0.5271, "type": "tag_new", "tag": 2}
+{"t": 0.5272, "type": "tag_new", "tag": 3}
+{"t": 3.536, "type": "goal", "goal": [-0.2749999999999999, -0.07499999999999996], "why": "reached"}
+{"t": 7.015, "type": "tag_new", "tag": 6}
+{"t": 7.1824, "type": "goal", "goal": [-0.4249999999999998, -0.07499999999999996], "why": "reached"}
+{"t": 8.677, "type": "goal", "goal": [-0.5249999999999999, 0.025000000000000133], "why": "reached"}
+{"t": 11.264, "type": "goal", "goal": [-0.6749999999999998, 0.07500000000000018], "why": "reached"}
+{"t": 13.234, "type": "goal", "goal": [-0.825, 0.27500000000000013], "why": "reached"}
+{"t": 15.0394, "type": "end", "reason": "no position from the phone for 1 s (recording)", "x": -0.775, "y": 0.189, "heading": 2.263, "infrared": [0, 0, 0], "doing": "driving"}

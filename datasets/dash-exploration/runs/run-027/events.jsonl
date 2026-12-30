@@ -1,0 +1,33 @@
+{"t": 0.0, "type": "goal", "goal": [-0.175, -0.025000000000000022], "why": "no goal"}
+{"t": 0.3516, "type": "tag_new", "tag": 2}
+{"t": 0.3517, "type": "tag_new", "tag": 3}
+{"t": 1.5312, "type": "goal", "goal": [-0.325, -0.125], "why": "reached"}
+{"t": 2.8676, "type": "tag_moved", "tag": 3, "by_m": 0.114}
+{"t": 3.0627, "type": "goal", "goal": [-0.42500000000000004, -0.275], "why": "reached"}
+{"t": 4.6997, "type": "goal", "goal": [-0.525, -0.375], "why": "reached"}
+{"t": 5.9355, "type": "goal", "goal": [-0.475, -0.525], "why": "reached"}
+{"t": 8.6481, "type": "goal", "goal": [0.025000000000000022, -0.22499999999999998], "why": "reached"}
+{"t": 13.8665, "type": "tag_new", "tag": 5}
+{"t": 14.2121, "type": "tag_new", "tag": 4}
+{"t": 18.0775, "type": "goal", "goal": [0.17500000000000004, -0.22499999999999998], "why": "reached"}
+{"t": 19.2556, "type": "goal", "goal": [0.32500000000000007, -0.175], "why": "reached"}
+{"t": 20.5839, "type": "goal", "goal": [0.475, 0.025000000000000022], "why": "reached"}
+{"t": 24.1497, "type": "goal", "goal": [-0.125, 0.22499999999999998], "why": "reached"}
+{"t": 33.8342, "type": "goal", "goal": [-0.22499999999999998, 0.3750000000000001], "why": "reached"}
+{"t": 35.4297, "type": "goal", "goal": [-0.42500000000000004, 0.42499999999999993], "why": "reached"}
+{"t": 37.6756, "type": "goal", "goal": [-0.625, 0.025000000000000022], "why": "reached"}
+{"t": 44.4648, "type": "goal", "goal": [-0.625, -0.07499999999999996], "why": "reached"}
+{"t": 45.2923, "type": "goal", "goal": [-0.625, -0.175], "why": "reached"}
+{"t": 46.3203, "type": "goal", "goal": [-0.125, -0.625], "why": "reached"}
+{"t": 49.0336, "type": "revisit", "odom_gap_m": 0.15, "path_between_m": 2.954, "phone_gap_m": 0.1}
+{"t": 53.8178, "type": "goal", "goal": [0.3750000000000001, -0.42500000000000004], "why": "reached"}
+{"t": 55.6977, "type": "tag_moved", "tag": 5, "by_m": 0.144}
+{"t": 56.8711, "type": "tag_moved", "tag": 4, "by_m": 0.117}
+{"t": 60.6634, "type": "goal", "goal": [0.525, -0.375], "why": "reached"}
+{"t": 62.0508, "type": "goal", "goal": [0.525, 0.17500000000000004], "why": "reached"}
+{"t": 69.2538, "type": "goal", "goal": [-0.025000000000000022, 0.5750000000000001], "why": "reached"}
+{"t": 77.2689, "type": "goal", "goal": [-0.575, 0.525], "why": "reached"}
+{"t": 79.7147, "type": "tag_moved", "tag": 3, "by_m": 0.135}
+{"t": 81.7267, "type": "revisit", "odom_gap_m": 0.129, "path_between_m": 3.514, "phone_gap_m": 0.119}
+{"t": 83.3083, "type": "goal", "goal": [0.525, 0.525], "why": "reached"}
+{"t": 90.0123, "type": "end", "reason": "time limit", "x": -0.537, "y": 0.529, "heading": 17.982, "infrared": [0, 0, 2], "doing": "turning on the spot"}

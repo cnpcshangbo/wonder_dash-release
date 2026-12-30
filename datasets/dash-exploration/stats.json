@@ -1,0 +1,32 @@
+{
+ "sessions": 33,
+ "modes": {
+  "early-explore": 17,
+  "nearest": 2,
+  "gain": 4,
+  "gain+avoid": 6,
+  "gain+curves": 4
+ },
+ "end_reasons": {
+  "time limit": 15,
+  "the robot reported a bump or stall": 4,
+  "knocked: it turned without its wheels": 3,
+  "(no summary)": 1,
+  "no steady connection: no robot found: is it on, and is no other app connected?": 1,
+  "the robot reported a bump or stall (sustained)": 3,
+  "no robot packet for 0.5 s": 1,
+  "no frontier left": 1,
+  "no picture searched for tags for 1 s (26 pictures searched)": 1,
+  "no position from the phone for 1 s (recording)": 1,
+  "no picture searched for tags for 1 s (860 pictures searched)": 1,
+  "the phone contradicts the wheels, so obstacles cannot be placed": 1
+ },
+ "with_prediction": 33,
+ "with_tags": 16,
+ "with_summary": 32,
+ "dates": [
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28"
+ ]
+}

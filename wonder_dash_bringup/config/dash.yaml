@@ -1,0 +1,34 @@
+# Driver settings. "Seen" means on one real Dash on 2026-12-25; "rough" means by its own
+# sensors only, so it still needs a tape measure (step A3 in docs/hardware_checklist.md).
+/**:
+  ros__parameters:
+    # Safety
+    max_linear: 0.2             # m/s
+    max_angular: 1.0            # rad/s
+    cmd_timeout: 0.5            # s
+    pause_time: 2.0             # s without cmd_vel before it's followed after an interruption;
+                                # a restarted driver waits for a zero instead
+    settle_time: 3.0            # s without motion after connecting: new connections drop
+    stop_when_lifted: true
+    coast_time: 0.1             # s, actions stop this much travel early; raise if they overshoot
+
+    # Drive command
+    drive_encoding: packed      # packed or lin_ang
+    angular_sign: 1             # seen: positive turns left
+    packed_linear_lsb: 0.0019   # m/s per count, seen at 50 to 200 counts, rough
+    packed_angular_lsb: 0.008   # rad/s per count, seen at 60 and 120 counts, rough
+
+    # Odometry
+    # Diameter and ticks give 0.192 mm per tick, give or take 0.005. SINGLE MEASUREMENT:
+    # one run of 327 mm on camera. The robot's own position says 0.197, the
+    # manufacturer's constants 0.2055. Calipers on the wheel should settle it.
+    wheel_diameter: 0.0733      # m; the robot model has the same wheel and track
+    ticks_per_rev: 1200
+    track_width: 0.094          # m, from 489 ticks per radian at 0.192 mm per tick
+    left_tick_sign: 1           # seen
+    right_tick_sign: 1          # seen
+    heading_source: robot       # robot or wheels
+
+    # ROS
+    publish_tf: true
+    stamped_cmd_vel: false

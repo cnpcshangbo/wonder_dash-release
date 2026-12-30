@@ -1,0 +1,20 @@
+{"t": 0.0, "type": "goal", "goal": [0.125, 0.125], "why": "no goal"}
+{"t": 6.9676, "type": "goal", "goal": [-0.07499999999999996, 0.125], "why": "reached"}
+{"t": 13.7459, "type": "goal", "goal": [-0.125, 0.025000000000000022], "why": "reached"}
+{"t": 16.7771, "type": "goal", "goal": [-0.025000000000000022, 0.22499999999999998], "why": "reached"}
+{"t": 25.1187, "type": "goal", "goal": [-0.175, 0.275], "why": "reached"}
+{"t": 29.3653, "type": "goal", "goal": [-0.22499999999999998, 0.125], "why": "reached"}
+{"t": 34.1157, "type": "goal", "goal": [-0.175, 0.025000000000000022], "why": "reached"}
+{"t": 36.8458, "type": "goal", "goal": [-0.175, -0.07499999999999996], "why": "reached"}
+{"t": 37.503, "type": "goal", "goal": [-0.07499999999999996, -0.125], "why": "reached"}
+{"t": 39.6246, "type": "goal", "goal": [-0.275, -0.125], "why": "reached"}
+{"t": 39.9274, "type": "revisit", "path_between_m": 1.046, "odom_gap_m": 0.144, "arkit_gap_m": 0.124, "arkit_tracking": 3, "conflict": false}
+{"t": 46.5004, "type": "goal", "goal": [-0.325, -0.22499999999999998], "why": "reached"}
+{"t": 49.178, "type": "goal", "goal": [-0.175, -0.275], "why": "reached"}
+{"t": 54.433, "type": "goal", "goal": [-0.375, -0.325], "why": "reached"}
+{"t": 61.7582, "type": "goal", "goal": [-0.42500000000000004, -0.42500000000000004], "why": "reached"}
+{"t": 63.9799, "type": "goal", "goal": [-0.22499999999999998, -0.42500000000000004], "why": "reached"}
+{"t": 70.3445, "type": "goal", "goal": [-0.42500000000000004, -0.525], "why": "reached"}
+{"t": 78.2763, "type": "goal", "goal": [-0.22499999999999998, -0.575], "why": "reached"}
+{"t": 85.345, "type": "goal", "goal": [-0.175, -0.42500000000000004], "why": "reached"}
+{"t": 90.0487, "type": "end", "reason": "time limit"}

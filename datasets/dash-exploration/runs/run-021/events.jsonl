@@ -1,0 +1,6 @@
+{"t": -11.8519, "type": "bump", "doing": "turning on the spot"}
+{"t": 0.0, "type": "goal", "goal": [-0.12499999999999978, -0.12499999999999978], "why": "no goal"}
+{"t": 0.3675, "type": "tag_new", "tag": 2}
+{"t": 0.3676, "type": "tag_new", "tag": 3}
+{"t": 2.6283, "type": "goal", "goal": [-0.2749999999999999, -0.07499999999999996], "why": "reached"}
+{"t": 5.1956, "type": "end", "reason": "no picture searched for tags for 1 s (26 pictures searched)", "x": -0.127, "y": -0.103, "heading": 3.035, "infrared": [0, 0, 1], "doing": "driving"}

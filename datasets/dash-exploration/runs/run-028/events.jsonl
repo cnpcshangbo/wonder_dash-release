@@ -1,0 +1,28 @@
+{"t": 0.0, "type": "goal", "goal": [-0.175, -0.025000000000000022], "why": "no goal"}
+{"t": 0.4593, "type": "tag_new", "tag": 2}
+{"t": 0.4594, "type": "tag_new", "tag": 3}
+{"t": 1.5271, "type": "goal", "goal": [-0.325, -0.22499999999999998], "why": "reached"}
+{"t": 4.1396, "type": "goal", "goal": [-0.42500000000000004, -0.375], "why": "reached"}
+{"t": 5.5848, "type": "goal", "goal": [-0.525, -0.525], "why": "reached"}
+{"t": 7.0764, "type": "goal", "goal": [0.22499999999999998, -0.125], "why": "reached"}
+{"t": 12.4749, "type": "tag_new", "tag": 5}
+{"t": 15.4722, "type": "tag_new", "tag": 4}
+{"t": 19.4882, "type": "goal", "goal": [0.3750000000000001, -0.025000000000000022], "why": "reached"}
+{"t": 21.0327, "type": "goal", "goal": [0.525, 0.025000000000000022], "why": "reached"}
+{"t": 22.471, "type": "goal", "goal": [-0.325, 0.17500000000000004], "why": "reached"}
+{"t": 35.9322, "type": "goal", "goal": [-0.525, 0.07500000000000007], "why": "reached"}
+{"t": 37.8536, "type": "goal", "goal": [-0.575, -0.07499999999999996], "why": "reached"}
+{"t": 39.7323, "type": "goal", "goal": [0.32500000000000007, -0.525], "why": "reached"}
+{"t": 43.5929, "type": "revisit", "odom_gap_m": 0.102, "path_between_m": 3.4, "phone_gap_m": 0.109}
+{"t": 50.4725, "type": "goal", "goal": [0.525, -0.275], "why": "reached"}
+{"t": 54.6917, "type": "goal", "goal": [0.5750000000000001, -0.175], "why": "reached"}
+{"t": 55.5338, "type": "goal", "goal": [-0.07499999999999996, 0.525], "why": "reached"}
+{"t": 57.4446, "type": "revisit", "odom_gap_m": 0.102, "path_between_m": 3.259, "phone_gap_m": 0.058}
+{"t": 64.0144, "type": "goal", "goal": [-0.575, 0.32500000000000007], "why": "reached"}
+{"t": 67.0126, "type": "tag_moved", "tag": 2, "by_m": 0.151}
+{"t": 67.6809, "type": "tag_moved", "tag": 3, "by_m": 0.203}
+{"t": 69.4949, "type": "goal", "goal": [0.5750000000000001, 0.525], "why": "reached"}
+{"t": 73.8373, "type": "revisit", "odom_gap_m": 0.133, "path_between_m": 3.492, "phone_gap_m": 0.058}
+{"t": 76.5177, "type": "tag_moved", "tag": 4, "by_m": 0.111}
+{"t": 84.6474, "type": "goal", "goal": [-0.07499999999999996, -0.175], "why": "reached"}
+{"t": 90.0001, "type": "end", "reason": "time limit", "x": 0.662, "y": 0.45, "heading": 17.703, "infrared": [0, 0, 5], "doing": "turning on the spot"}

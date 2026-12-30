@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>wonder_dash_driver</name>
+  <version>0.1.0</version>
+  <description>ROS 2 driver for the Wonder Workshop Dash robot over Bluetooth LE, with a simulated robot. Unofficial, not affiliated with Wonder Workshop.</description>
+  <maintainer email="cnpcshangbo@gmail.com">Bo Shang</maintainer>
+  <license>Apache-2.0</license>
+  <license file="LICENSE-MIT">MIT</license>
+
+  <url type="repository">https://github.com/cnpcshangbo/wonder_dash</url>
+  <url type="bugtracker">https://github.com/cnpcshangbo/wonder_dash/issues</url>
+
+  <depend>diagnostic_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>rcl_interfaces</depend>
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>tf2_ros_py</depend>
+  <depend>wonder_dash_msgs</depend>
+  <exec_depend>python3-bleak</exec_depend>
+
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

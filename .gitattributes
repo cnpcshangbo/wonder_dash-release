@@ -1,0 +1,3 @@
+# Keep CI workflows out of release archives (bloom upstream imports):
+# pushing them to the release repository requires the workflow OAuth scope.
+.github/workflows/ci.yml export-ignore

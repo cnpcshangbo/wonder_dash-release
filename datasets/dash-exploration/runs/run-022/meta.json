@@ -1,0 +1,86 @@
+{
+ "kind": "exploration",
+ "robot": "real",
+ "goal_rule": "gain",
+ "curves": false,
+ "prediction": "gain+avoid floor3 repeat3, see PLAN.md",
+ "floor_m": 3.0,
+ "bound_m": 1.15,
+ "limit_m": 1.25,
+ "max_seconds": 600.0,
+ "start_heading_target_deg": 180.0,
+ "phone": true,
+ "tags": {
+  "0": {
+   "size_m": 0.065,
+   "radius_m": 0.15
+  },
+  "1": {
+   "size_m": 0.065,
+   "landmark": true
+  },
+  "2": {
+   "size_m": 0.065,
+   "radius_m": 0.15
+  },
+  "3": {
+   "size_m": 0.065,
+   "landmark": true
+  },
+  "4": {
+   "size_m": 0.065,
+   "landmark": true
+  },
+  "5": {
+   "size_m": 0.065,
+   "landmark": true
+  },
+  "6": {
+   "size_m": 0.065,
+   "landmark": true
+  },
+  "7": {
+   "size_m": 0.065,
+   "landmark": true
+  }
+ },
+ "avoid": true,
+ "video": true,
+ "return": false,
+ "clearance_m": 0.18,
+ "cell_m": 0.05,
+ "speed_asked_mps": 0.12,
+ "turn_asked_radps": 0.7,
+ "scales": {
+  "linear_lsb": 0.002,
+  "angular_lsb": 0.015
+ },
+ "ir_obstacle": 30,
+ "ir_avoid": 45,
+ "bump_seconds": 2.0,
+ "drive_speed_mps": 0.104,
+ "turn_speed_radps": 0.39,
+ "settle_s": 3.0,
+ "max_silence_s": 0.8,
+ "max_step_m": 0.1,
+ "max_twist_deg": 15,
+ "stuck_s_ticks": [
+  1.5,
+  50
+ ],
+ "source_sha256": {
+  "explorer.py": "3b1644bfea22eb09d1ccf9c737a9d7e5bba5a60aac119d98f03eb3f1aafea9c0",
+  "page.html": "45b673bf4982cb1f83c84f5c645f6e6f2349c62c2445e8d32c8d345dbfcb39dd",
+  "phone_map.py": "a48effb20806abe8307d79300a6e72475127455120694509dd2d9d702f6cfcb5",
+  "tags.py": "198c4982757ca42d51da7e53c249fd3533fc4b692c98db909d5c49e620901f97",
+  "wonder_dash_driver/__init__.py": "416a00b930e5f3cc6435c66a925ede8443b646541e735ce412d616b28e3dc1cb",
+  "wonder_dash_driver/ble.py": "f91218013da0d31871ecc0e4af4ec1e0014a52231cdfeb75132dfd69219edbdc",
+  "wonder_dash_driver/fake.py": "f38ed88957b8d705bb57cb1649b601d7a4cc2617b0fab4cef4b437a6bffdf80f",
+  "wonder_dash_driver/kinematics.py": "d0cd0651d15d8f4ef9aef0eadf62bbb0199a7f94fd84b39fd2e9ed5ac64bc56a",
+  "wonder_dash_driver/link.py": "1702e09d70f49ad284a804581aba43b4e9c3a60fc2a509677442cef7ec8ad368",
+  "wonder_dash_driver/protocol.py": "37739ceb9ef83fe309ba72722f0c442e93230f24943dc4bbc126a6b3b5eb167f"
+ },
+ "start_heading_deg": 175.55,
+ "run_id": "run-022",
+ "date": "2026-12-27"
+}

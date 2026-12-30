@@ -1,0 +1,159 @@
+<?xml version="1.0"?>
+<!--
+  Approximate model of the Wonder Workshop Dash. Unofficial.
+
+  Only the outer size (170 x 182 x 161 mm) and the mass (798 g) are published
+  figures, and which of the first two is the length is an assumption. Wheel size
+  and track width are the driver's defaults, which rest on a single measurement;
+  the manufacturer's software has 78.5 and 96 mm. Everything else is estimated
+  from pictures. TODO: measure a real robot.
+
+  base_link sits on the floor, midway between the wheels: x forward, y left.
+-->
+<robot name="wonder_dash" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="prefix" default=""/>
+  <xacro:property name="p" value="$(arg prefix)"/>
+
+  <!-- Published size and mass -->
+  <xacro:property name="length" value="0.170"/>
+  <xacro:property name="width" value="0.182"/>
+  <xacro:property name="height" value="0.161"/>
+  <!-- Keep equal to wheel_diameter / 2 and track_width in wonder_dash_bringup/config/dash.yaml -->
+  <xacro:property name="wheel_radius" value="0.03665"/>
+  <xacro:property name="track" value="0.094"/>
+  <!-- Estimated -->
+  <xacro:property name="wheel_width" value="0.012"/>
+  <xacro:property name="head_radius" value="0.045"/>
+  <xacro:property name="body_height" value="0.070"/>
+  <xacro:property name="body_bottom" value="0.008"/>
+  <xacro:property name="caster_radius" value="0.008"/>
+  <xacro:property name="sensor_height" value="0.045"/>
+  <!-- Adds up to the published 0.798 kg -->
+  <xacro:property name="body_mass" value="0.548"/>
+  <xacro:property name="head_mass" value="0.180"/>
+  <xacro:property name="wheel_mass" value="0.030"/>
+  <xacro:property name="caster_mass" value="0.010"/>
+
+  <material name="dash_blue"><color rgba="0.10 0.65 0.80 1"/></material>
+  <material name="dash_orange"><color rgba="0.95 0.50 0.10 1"/></material>
+  <material name="dash_dark"><color rgba="0.15 0.15 0.18 1"/></material>
+
+  <xacro:macro name="shape" params="xyz rpy:='0 0 0' material:='' *geometry">
+    <visual>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+      <geometry><xacro:insert_block name="geometry"/></geometry>
+      <material name="${material}"/>
+    </visual>
+    <collision>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+      <geometry><xacro:insert_block name="geometry"/></geometry>
+    </collision>
+  </xacro:macro>
+
+  <xacro:macro name="inertia" params="mass ixx iyy izz xyz:='0 0 0'">
+    <inertial>
+      <origin xyz="${xyz}"/>
+      <mass value="${mass}"/>
+      <inertia ixx="${ixx}" iyy="${iyy}" izz="${izz}" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+  </xacro:macro>
+
+  <xacro:macro name="sphere_inertia" params="mass radius">
+    <xacro:property name="i" value="${0.4 * mass * radius * radius}"/>
+    <xacro:inertia mass="${mass}" ixx="${i}" iyy="${i}" izz="${i}"/>
+  </xacro:macro>
+
+  <xacro:macro name="frame" params="name xyz yaw:=0">
+    <link name="${p}${name}"/>
+    <joint name="${p}${name}_joint" type="fixed">
+      <parent link="${p}base_link"/>
+      <child link="${p}${name}"/>
+      <origin xyz="${xyz}" rpy="0 0 ${yaw}"/>
+    </joint>
+  </xacro:macro>
+
+  <!-- Dynamics libraries ignore inertia on a root link, so the body is separate. -->
+  <link name="${p}base_link"/>
+  <link name="${p}body_link">
+    <xacro:shape xyz="0 0 0" material="dash_blue">
+      <box size="${length} ${width} ${body_height}"/>
+    </xacro:shape>
+    <xacro:inertia mass="${body_mass}"
+                   ixx="${body_mass / 12 * (width * width + body_height * body_height)}"
+                   iyy="${body_mass / 12 * (length * length + body_height * body_height)}"
+                   izz="${body_mass / 12 * (length * length + width * width)}"/>
+  </link>
+  <joint name="${p}body_joint" type="fixed">
+    <parent link="${p}base_link"/>
+    <child link="${p}body_link"/>
+    <origin xyz="0 0 ${body_bottom + body_height / 2}"/>
+  </joint>
+
+  <xacro:macro name="wheel" params="side y">
+    <link name="${p}${side}_wheel_link">
+      <xacro:shape xyz="0 0 0" rpy="${pi / 2} 0 0" material="dash_dark">
+        <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+      </xacro:shape>
+      <xacro:property name="across" value="${wheel_mass / 12 * (3 * wheel_radius * wheel_radius + wheel_width * wheel_width)}"/>
+      <xacro:inertia mass="${wheel_mass}" ixx="${across}" izz="${across}"
+                     iyy="${wheel_mass * wheel_radius * wheel_radius / 2}"/>
+    </link>
+    <joint name="${p}${side}_wheel_joint" type="continuous">
+      <parent link="${p}base_link"/>
+      <child link="${p}${side}_wheel_link"/>
+      <origin xyz="0 ${y} ${wheel_radius}"/>
+      <axis xyz="0 1 0"/>
+    </joint>
+  </xacro:macro>
+  <xacro:wheel side="left" y="${track / 2}"/>
+  <xacro:wheel side="right" y="${-track / 2}"/>
+
+  <link name="${p}caster_link">
+    <xacro:shape xyz="0 0 0" material="dash_dark">
+      <sphere radius="${caster_radius}"/>
+    </xacro:shape>
+    <xacro:sphere_inertia mass="${caster_mass}" radius="${caster_radius}"/>
+  </link>
+  <joint name="${p}caster_joint" type="fixed">
+    <parent link="${p}base_link"/>
+    <child link="${p}caster_link"/>
+    <origin xyz="${-length / 2 + 0.02} 0 ${caster_radius}"/>
+  </joint>
+
+  <!-- Head: pan is counter-clockwise positive, tilt is nose-down positive. -->
+  <xacro:property name="head_z" value="${height - head_radius}"/>
+  <link name="${p}head_pan_link"/>
+  <joint name="${p}head_pan_joint" type="revolute">
+    <parent link="${p}body_link"/>
+    <child link="${p}head_pan_link"/>
+    <origin xyz="0 0 ${head_z - body_bottom - body_height / 2}"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${radians(-120)}" upper="${radians(120)}" effort="1" velocity="4"/>
+  </joint>
+  <link name="${p}head_link">
+    <xacro:shape xyz="0 0 0" material="dash_blue">
+      <sphere radius="${head_radius}"/>
+    </xacro:shape>
+    <visual>
+      <origin xyz="${head_radius * 0.8} 0 0" rpy="0 ${pi / 2} 0"/>
+      <geometry><cylinder radius="${head_radius * 0.55}" length="${head_radius * 0.5}"/></geometry>
+      <material name="dash_orange"/>
+    </visual>
+    <xacro:sphere_inertia mass="${head_mass}" radius="${head_radius}"/>
+  </link>
+  <joint name="${p}head_tilt_joint" type="revolute">
+    <parent link="${p}head_pan_link"/>
+    <child link="${p}head_link"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="${radians(-24)}" upper="${radians(10)}" effort="1" velocity="4"/>
+  </joint>
+
+  <!-- Sensor positions and directions are estimates. -->
+  <xacro:frame name="imu_link" xyz="0 0 0.05"/>
+  <xacro:frame name="range_front_left_link" yaw="0.35"
+               xyz="${length / 2} 0.035 ${sensor_height}"/>
+  <xacro:frame name="range_front_right_link" yaw="-0.35"
+               xyz="${length / 2} -0.035 ${sensor_height}"/>
+  <xacro:frame name="range_rear_link" yaw="${pi}"
+               xyz="${-length / 2} 0 ${sensor_height}"/>
+</robot>

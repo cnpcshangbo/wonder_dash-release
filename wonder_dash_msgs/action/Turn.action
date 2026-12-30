@@ -1,0 +1,12 @@
+# Radians, counter-clockwise positive. May exceed one revolution.
+float64 angle
+# rad/s, zero for the configured maximum.
+float64 max_speed
+# Zero lets the driver choose from the angle and speed.
+builtin_interfaces/Duration time_allowance
+---
+bool success
+string message
+float64 angle_turned
+---
+float64 angle_turned

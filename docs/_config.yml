@@ -1,0 +1,21 @@
+title: wonder_dash
+description: Drive a Wonder Workshop Dash robot from ROS 2, with a phone strapped on for odometry, mapping and exploration experiments.
+theme: minima
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+header_pages:
+  - install.md
+  - results.md
+  - experiments.md
+  - course.md
+  - safety.md
+exclude:
+  - assets/README.md

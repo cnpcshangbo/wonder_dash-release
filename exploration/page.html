@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Dash explorer</title>
+<style>
+  body { font-family: sans-serif; background: #111; color: #eee; text-align: center; }
+  button { font-size: 20px; padding: 8px 24px; }
+  #stop { background: #c62828; color: #fff; }
+  #alert { font-size: 30px; font-weight: bold; background: #c62828; }
+  #status { font-size: 20px; margin: 8px; }
+  #phase { font-size: 24px; font-weight: bold; margin: 8px; color: #ffd54f; }
+  #info, #legend { width: 720px; margin: 6px auto; text-align: left; line-height: 1.7; }
+  canvas { background: #222; }
+</style>
+<h2>Dash explorer</h2>
+<button id="prepare">1 Prepare</button>
+<button id="start">2 Start</button>
+<button id="stop">Stop</button>
+<div id="alert"></div>
+<div id="status"></div>
+<div id="phase"></div>
+<div id="info"></div>
+<canvas id="map" width="720" height="720"></canvas>
+<div id="legend">
+  <span style="color:#fff">&#9679;</span> robot and its direction &nbsp;
+  <span style="color:#f0f">&#9679;</span> goal &nbsp;
+  <span style="color:#2a6">&#9632;</span> covered &nbsp;
+  <span style="color:#a5a">&#9632;</span> frontier: covered, next to unknown &nbsp;
+  <span style="color:#e33">&#9632;</span> obstacle by infrared<br>
+  <span style="color:#f90">&#9711;</span> obstacle with a tag, and its number &nbsp;
+  <span style="color:#356">&#9632;</span> looked at by the camera: no <i>tag</i> there, perhaps something else<br>
+  <span style="color:#ff0">&#9473;</span> path by odometry &nbsp;
+  <span style="color:#0cf">&#9473;</span> path by phone
+</div>
+<script>
+const canvas = document.getElementById('map'), g = canvas.getContext('2d');
+const put = (id, text) => { document.getElementById(id).textContent = text; };
+
+for (const name of ['prepare', 'start', 'stop']) {
+  document.getElementById(name).onclick = () =>
+    fetch('/' + name, {method: 'POST', headers: {'X-Explorer': '1'}});
+}
+
+function phoneText(s) {
+  if (s.phone_status !== 'recording') return s.phone_status;
+  if (s.phone_turn_deg === null) return 'waiting for its axes';
+  return `axes turned by ${s.phone_turn_deg}°, ${s.phone_gap_m} m from odometry`;
+}
+
+function draw(s) {
+  const scale = 360 / s.bound, n = s.grid.length, w = 720 / n;
+  const at = p => [(p[0] + s.bound) * scale, 720 - (p[1] + s.bound) * scale];
+  const cell = (i, j) => (s.grid[j] || '')[i];
+  g.clearRect(0, 0, 720, 720);
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
+    if (cell(i, j) === '0') {
+      if (s.looked_at && s.looked_at[j][i] === '1') {
+        g.fillStyle = '#356'; g.fillRect(i * w, 720 - (j + 1) * w, w, w);
+      }
+      continue;
+    }
+    const edge = [[1, 0], [-1, 0], [0, 1], [0, -1]].some(([a, b]) => cell(i + a, j + b) === '0');
+    g.fillStyle = cell(i, j) === '2' ? '#e33' : edge ? '#a5a' : '#2a6';
+    g.fillRect(i * w, 720 - (j + 1) * w, w, w);
+  }
+  const line = (points, colour, dash = []) => {
+    g.strokeStyle = colour; g.lineWidth = 2; g.setLineDash(dash); g.beginPath();
+    points.forEach((p, k) => k ? g.lineTo(...at(p)) : g.moveTo(...at(p)));
+    g.stroke(); g.setLineDash([]);
+  };
+  const dot = (p, radius, colour) => {
+    g.fillStyle = colour; g.beginPath(); g.arc(...at(p), radius, 0, 7); g.fill();
+  };
+  for (const [x, y, radius, number] of s.tags) {
+    g.strokeStyle = g.fillStyle = '#f90'; g.lineWidth = 3; g.beginPath();
+    g.arc(...at([x, y]), radius * scale, 0, 7); g.stroke();
+    g.font = '18px sans-serif'; g.fillText(number, ...at([x, y]));
+  }
+  line(s.path, '#ff0');
+  line(s.phone_path, '#0cf');
+  const here = [s.x, s.y];
+  if (s.goal) { line([here, s.goal], '#f0f', [8, 6]); dot(s.goal, 9, '#f0f'); }
+  dot(here, 10, '#fff');
+  line([here, [s.x + 0.1 * Math.cos(s.heading), s.y + 0.1 * Math.sin(s.heading)]], '#fff');
+}
+
+async function tick() {
+  let s;
+  try { s = await (await fetch('/state')).json(); } catch (error) {
+    put('alert', 'NO CONTACT WITH THE PROGRAM: pick up the robot');
+    return;
+  }
+  put('alert', s.alert); put('status', s.status); put('phase', s.phase);
+  put('info', `covered ${(s.covered * 0.0025).toFixed(2)} m² | robot's own heading ` +
+      `${s.raw_heading_deg}° | infrared ${s.infrared} | came back to an old place ` +
+      `${s.revisits} times | phone: ${phoneText(s)} | ` +
+      `camera: ${s.camera_status}`);
+  draw(s);
+}
+setInterval(tick, 300);
+tick();
+</script>
+</html>

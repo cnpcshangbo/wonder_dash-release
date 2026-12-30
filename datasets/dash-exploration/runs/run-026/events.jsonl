@@ -1,0 +1,19 @@
+{"t": 0.0, "type": "goal", "goal": [-0.175, -0.025000000000000022], "why": "no goal"}
+{"t": 0.3744, "type": "tag_new", "tag": 2}
+{"t": 0.3745, "type": "tag_new", "tag": 3}
+{"t": 1.5353, "type": "goal", "goal": [-0.275, -0.025000000000000022], "why": "reached"}
+{"t": 2.4599, "type": "goal", "goal": [-0.375, 0.07500000000000007], "why": "reached"}
+{"t": 4.0524, "type": "goal", "goal": [-0.475, 0.17500000000000004], "why": "reached"}
+{"t": 5.5363, "type": "goal", "goal": [-0.525, 0.32500000000000007], "why": "reached"}
+{"t": 6.9198, "type": "goal", "goal": [-0.525, 0.42499999999999993], "why": "reached"}
+{"t": 7.7449, "type": "goal", "goal": [-0.575, 0.525], "why": "reached"}
+{"t": 8.6173, "type": "goal", "goal": [0.17500000000000004, 0.22499999999999998], "why": "reached"}
+{"t": 13.5411, "type": "tag_new", "tag": 4}
+{"t": 15.5372, "type": "tag_new", "tag": 5}
+{"t": 18.7857, "type": "goal", "goal": [0.32500000000000007, 0.17500000000000004], "why": "reached"}
+{"t": 20.1767, "type": "goal", "goal": [0.3750000000000001, -0.025000000000000022], "why": "reached"}
+{"t": 22.5522, "type": "goal", "goal": [0.6250000000000001, -0.125], "why": "reached"}
+{"t": 23.3646, "type": "tag_moved", "tag": 5, "by_m": 0.108}
+{"t": 24.6086, "type": "goal", "goal": [-0.42500000000000004, -0.22499999999999998], "why": "reached"}
+{"t": 26.7903, "type": "phone_lost", "gap_m": 0.124}
+{"t": 30.0191, "type": "end", "reason": "time limit", "x": 0.591, "y": -0.344, "heading": -2.328, "infrared": [0, 0, 1], "doing": "driving"}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+type: software
+title: "wonder_dash: unofficial ROS 2 packages for the Wonder Workshop Dash robot"
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - given-names: Bo
+    family-names: Shang
+repository-code: https://github.com/cnpcshangbo/wonder_dash
+keywords:
+  - ROS 2
+  - educational robotics
+  - mobile robot
+  - odometry
+  - exploration

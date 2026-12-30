@@ -1,0 +1,13 @@
+{"t": 0.0, "type": "goal", "goal": [-0.12499999999999978, -0.12499999999999978], "why": "no goal"}
+{"t": 0.4383, "type": "tag_new", "tag": 4}
+{"t": 3.1308, "type": "goal", "goal": [-0.22499999999999987, -0.02499999999999991], "why": "reached"}
+{"t": 6.9451, "type": "tag_new", "tag": 5}
+{"t": 7.1213, "type": "goal", "goal": [-0.3749999999999999, -0.12499999999999978], "why": "reached"}
+{"t": 10.3934, "type": "goal", "goal": [-0.5249999999999999, -0.17499999999999982], "why": "reached"}
+{"t": 12.1415, "type": "goal", "goal": [-0.6249999999999999, -0.3749999999999999], "why": "reached"}
+{"t": 15.2511, "type": "goal", "goal": [-0.7749999999999999, -0.5249999999999999], "why": "reached"}
+{"t": 17.6569, "type": "goal", "goal": [-0.825, -0.6249999999999999], "why": "reached"}
+{"t": 17.8196, "type": "wait", "why": "no picture searched for tags for 1 s (98 pictures searched)"}
+{"t": 17.8702, "type": "go on", "waited_s": 0.05}
+{"t": 17.8702, "type": "goal", "goal": [-0.9249999999999999, -0.6249999999999999], "why": "no goal"}
+{"t": 18.0372, "type": "end", "reason": "knocked: it turned without its wheels", "x": -0.742, "y": -0.509, "heading": 3.867, "infrared": [2, 1, 1], "doing": "driving"}

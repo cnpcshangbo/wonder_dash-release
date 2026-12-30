@@ -1,0 +1,8 @@
+# One of: neck, left_ear, right_ear, tail, eye. Empty means all of them.
+string light
+# 0.0 to 1.0. The tail and eye are single-colour: the largest component sets the
+# brightness. Alpha is ignored.
+std_msgs/ColorRGBA color
+---
+bool success
+string message

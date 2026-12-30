@@ -1,0 +1,6 @@
+{"t": 0.0, "type": "goal", "goal": [0.125, 0.125], "why": "no goal"}
+{"t": 7.1215, "type": "goal", "goal": [-0.07499999999999996, 0.125], "why": "reached"}
+{"t": 13.9422, "type": "goal", "goal": [0.125, 0.22499999999999998], "why": "reached"}
+{"t": 21.1493, "type": "goal", "goal": [0.17500000000000004, 0.07500000000000007], "why": "reached"}
+{"t": 25.8932, "type": "goal", "goal": [0.07500000000000007, 0.275], "why": "reached"}
+{"t": 30.0378, "type": "end", "reason": "time limit"}

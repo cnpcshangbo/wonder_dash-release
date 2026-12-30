@@ -1,0 +1,12 @@
+# Metres along the current heading. Negative drives backward.
+float64 distance
+# m/s, zero for the configured maximum.
+float64 max_speed
+# Zero lets the driver choose from the distance and speed.
+builtin_interfaces/Duration time_allowance
+---
+bool success
+string message
+float64 distance_travelled
+---
+float64 distance_travelled

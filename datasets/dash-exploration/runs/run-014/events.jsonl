@@ -1,0 +1,2 @@
+{"t": 0.0, "type": "goal", "goal": [0.125, 0.125], "why": "no goal"}
+{"t": 2.7775, "type": "end", "reason": "the robot reported a bump or stall (sustained)"}

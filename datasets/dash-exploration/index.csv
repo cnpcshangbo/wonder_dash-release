@@ -1,0 +1,34 @@
+run_id,date,mode,floor_m,max_seconds,prediction,explored_s,covered_cells,path_m,reason,camera_waits,has_tags,has_summary
+run-001,2026-12-26,early-explore,1.8,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",90.03,186,2.196,time limit,0,False,True
+run-002,2026-12-26,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",90.05,170,2.019,time limit,0,False,True
+run-003,2026-12-26,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",90.05,189,2.18,time limit,0,False,True
+run-004,2026-12-26,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",36.28,95,0.785,the robot reported a bump or stall,0,False,True
+run-005,2026-12-26,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",90.05,163,2.059,time limit,0,False,True
+run-006,2026-12-26,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",32.44,99,0.722,knocked: it turned without its wheels,0,False,True
+run-007,2026-12-26,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",90.05,171,2.095,time limit,0,False,True
+run-008,2026-12-27,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",0.0,0,0.0,the robot reported a bump or stall,0,False,True
+run-009,2026-12-27,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",28.99,85,0.677,the robot reported a bump or stall,0,False,True
+run-010,2026-12-27,early-explore,2.0,90.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",,,,,0,False,False
+run-011,2026-12-27,early-explore,2.0,180.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",0.0,0,0.0,"no steady connection: no robot found: is it on, and is no other app connected?",0,False,True
+run-012,2026-12-27,early-explore,2.0,180.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",33.79,89,0.745,the robot reported a bump or stall,0,False,True
+run-013,2026-12-27,early-explore,2.0,180.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",20.2,58,0.401,the robot reported a bump or stall (sustained),0,False,True
+run-014,2026-12-27,early-explore,2.0,180.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",2.78,30,0.014,the robot reported a bump or stall (sustained),0,False,True
+run-015,2026-12-27,early-explore,2.0,180.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",131.53,240,3.387,no robot packet for 0.5 s,0,False,True
+run-016,2026-12-27,early-explore,2.0,30.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",30.04,70,0.539,time limit,0,False,True
+run-017,2026-12-27,early-explore,2.0,360.0,"{""gain"": [0.87, 0.98], ""ends"": ""time limit, guard not reached"", ""without_the_change"": ""gain -1.0, guard after 8 to 21 s""}",103.08,177,2.187,the robot reported a bump or stall (sustained),0,False,True
+run-018,2026-12-27,nearest,2.0,300.0,"long run up to 300s instead of 30s; new repo BT driver + tag recording, no tag steering",300.01,497,7.337,time limit,0,True,True
+run-019,2026-12-27,gain,3.0,600.0,"gain explorer first real run, floor 3.0, cap 600s",79.26,528,5.326,knocked: it turned without its wheels,0,True,True
+run-020,2026-12-27,gain+avoid,3.0,600.0,"gain+avoid floor3, see PLAN.md",51.55,347,3.177,no frontier left,0,True,True
+run-021,2026-12-27,gain+avoid,3.0,600.0,"gain+avoid floor3 repeat2, see PLAN.md",5.2,50,0.169,no picture searched for tags for 1 s (26 pictures searched),0,True,True
+run-022,2026-12-27,gain+avoid,3.0,600.0,"gain+avoid floor3 repeat3, see PLAN.md",15.04,136,0.923,no position from the phone for 1 s (recording),0,True,True
+run-023,2026-12-27,gain+avoid,3.0,600.0,"gain + avoid repaired, see PLAN.md",18.04,157,1.006,knocked: it turned without its wheels,1,True,True
+run-024,2026-12-28,gain+avoid,2.0,600.0,"gain + avoid, 2 m, NEXT-DRIVE.md",145.04,612,8.387,no picture searched for tags for 1 s (860 pictures searched),3,True,True
+run-025,2026-12-28,gain+avoid,2.0,600.0,"waitfix validation, see PLAN.md",55.76,350,3.173,"the phone contradicts the wheels, so obstacles cannot be placed",0,True,True
+run-026,2026-12-28,gain+curves,2.0,30.0,curves trial 30s not scored,30.02,321,2.657,time limit,0,True,True
+run-027,2026-12-28,gain,2.0,90.0,AB session1 gain 90s pred 554 (498-614),90.01,608,6.528,time limit,0,True,True
+run-028,2026-12-28,gain+curves,2.0,90.0,AB session1 curves 90s pred 602 (482-639),90.0,647,8.338,time limit,0,True,True
+run-029,2026-12-28,nearest,2.0,90.0,AB session2 nearest 90s pred 180 (154-214),90.02,161,2.08,time limit,0,True,True
+run-030,2026-12-28,gain,2.0,90.0,AB session2 gain 90s pred 554 (498-614),90.04,582,6.277,time limit,0,True,True
+run-031,2026-12-28,gain+curves,2.0,90.0,AB session2 curves 90s pred 602 (482-639),90.0,627,7.692,time limit,0,True,True
+run-032,2026-12-28,gain,2.0,90.0,AB session3 gain 90s pred 554 (498-614),90.02,614,6.684,time limit,0,True,True
+run-033,2026-12-28,gain+curves,2.0,90.0,AB session3 curves 90s pred 602 (482-639),90.04,636,7.94,time limit,0,True,True
