@@ -1,0 +1,13 @@
+Source: ros-rolling-wonder-dash-description
+Section: misc
+Priority: optional
+Maintainer: "Bo Shang" <cnpcshangbo@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), liburdfdom-tools <!nocheck>, ros-rolling-ament-cmake, ros-rolling-ament-cmake-pytest <!nocheck>, ros-rolling-xacro <!nocheck>, ros-rolling-ros-workspace
+Homepage: https://index.ros.org/p/wonder_dash_description/#rolling
+Standards-Version: 3.9.2
+
+Package: ros-rolling-wonder-dash-description
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-joint-state-publisher, ros-rolling-launch, ros-rolling-launch-ros, ros-rolling-robot-state-publisher, ros-rolling-xacro, ros-rolling-ros-workspace
+Description: Approximate URDF model of the Wonder Workshop Dash robot.
+ Unofficial, not affiliated with Wonder Workshop.
