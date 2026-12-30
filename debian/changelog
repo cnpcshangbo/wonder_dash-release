@@ -1,0 +1,8 @@
+ros-rolling-wonder-dash-description (0.1.0-1resolute) resolute; urgency=high
+
+  * First version: URDF model of the Dash robot. The outer size, mass, wheel size and track width
+    come from a source or a measurement. All other dimensions are estimates.
+
+ -- "Bo Shang" <cnpcshangbo@gmail.com>  Wed, 30 Dec 2026 00:00:00 -0000
+
+
